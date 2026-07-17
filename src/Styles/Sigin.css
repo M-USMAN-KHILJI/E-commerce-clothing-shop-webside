@@ -1,0 +1,166 @@
+.main_sigin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #f8f9fc;
+}
+
+.inputMain_sigin {
+    display: flex;
+    flex-direction: row;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.08);
+    max-width: 2000px;
+    /* Wider to accommodate both like the user's manual edits */
+    width: 100%;
+    min-height: 900px;
+    padding: 16px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.form_sigin_container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.form_sigin {
+    width: 100%;
+    max-width: 500px;
+}
+
+.form_sigin h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+.form_sigin h5 {
+    font-size: 16px;
+    font-weight: 400;
+    color: #666;
+    margin-bottom: 40px;
+    margin-top: 0;
+}
+
+.form_input_sigin {
+    display: flex;
+    flex-direction: column;
+}
+
+.input_header {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.input_heading {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #333 !important;
+    margin-bottom: 0 !important;
+}
+
+.input_container {
+    position: relative;
+    margin-bottom: 24px;
+    width: 100%;
+}
+
+.input_container input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #000;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.input_container input:hover,
+.input_container input:focus {
+    border: 1px solid #5C3399;
+    box-shadow: 0px 0px 5px 1px black inset;
+}
+
+.signupButton {
+    width: 100%;
+    padding: 14px;
+    background-color: #5C3399;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 20px;
+}
+
+.signupButton:hover {
+    background-color: #4127e2;
+    box-shadow: 0px 0px 5px 1px black inset;
+}
+
+.login_link {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 15px;
+}
+
+.login_link p {
+    color: #666;
+}
+
+.login_link a {
+    color: #5C3399;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.Separator_sigin {
+    width: 1px;
+    background-color: black;
+    height: 80%;
+    min-height: 500px;
+    border-radius: 5px;
+    margin: 0 20px;
+}
+
+.image_sigin {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img_sigin {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+@media (max-width: 900px) {
+    .inputMain_sigin {
+        flex-direction: column-reverse;
+        padding: 24px;
+    }
+
+    .Separator_sigin {
+        display: none;
+    }
+
+    .image_sigin {
+        margin-bottom: 30px;
+    }
+}

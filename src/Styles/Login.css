@@ -1,0 +1,234 @@
+.img {
+    width: 500px;
+    height: 820px;
+    margin-top: 40px;
+    margin-left: 80px;
+    margin-bottom: 40px;
+    border-radius: 50px;
+    /* box-shadow: 1px 1px 50px 10px #0000002f; */
+
+}
+
+.form_input {
+    display: flex;
+    flex-direction: column;
+    ;
+    /* gap: 20px; */
+}
+
+.form_input input {
+    width: 500px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #000000;
+}
+
+.form_input button {
+    width: 500px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #5C3399;
+    color: #fff;
+    margin-top: 30px;
+}
+
+.form_input input:hover {
+    border: 1   px solid #5C3399;
+    box-shadow: 0px 0px 5px 1px black inset;
+}
+
+.form_input button:hover {
+    background-color: #4127e2;
+    cursor: pointer;
+    box-shadow: 0px 0px 5px 1px black inset;
+    transition-duration: 0.2s;
+    transition: all 0.5s ease;
+
+}
+
+.email_heading {
+    margin-top: 30px;
+    margin-bottom: 10px;
+
+}
+
+.inputMain {
+    display: flex;
+    flex-direction: row;
+}
+
+.form {
+    margin-left: 200px;
+    margin-top: 150px;
+}
+
+.Separator {
+    width: 1px;
+    background-color: black;
+    margin-left: 250px;
+    margin-top: 60px;
+    height: 850px;
+    border-radius: 5px;
+}
+
+
+.password_input_container {
+    position: relative;
+    width: 850px;
+    /* input is 500px + padding */
+}
+
+.eye_icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-style: normal;
+}
+
+.forgot_password {
+    text-align: right;
+    margin-top: 10px;
+    width: 520px;
+}
+
+.forgot_password a {
+    color: #5C3399;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.or_continue {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 490px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    margin-left: 5px;
+}
+
+.or_continue .line {
+    height: 1px;
+    background-color: #e0e0e0;
+    flex-grow: 1;
+}
+
+.or_continue p {
+    margin: 0 15px;
+    color: #777;
+    font-size: 14px;
+}
+
+.Or {
+    margin-top: 30px;
+    margin-left: 15px;
+}
+
+.social_buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 500px;
+}
+
+.social_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.social_btn:hover {
+    background-color: #f9f9f9;
+}
+
+.signup_link {
+    text-align: center;
+    width: 520px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+.signup_link a {
+    color: #5C3399;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.google {
+    margin-left: -10px;
+    width: 510px;
+    height: 50px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 10px;
+
+}
+
+.google:hover {
+    background-color: #e3e3e3;
+    cursor: pointer;
+    transition-duration: 0.2s;
+    box-shadow: 0px 0px 1px 1px black;
+    transform: scaleY(1.02);
+    transition: all 0.5s ease;
+
+}
+
+
+
+
+
+
+
+
+/* .form {
+    margin-top: 40px;
+    margin-left: 65px;
+    margin-bottom: 40px;
+    margin-right: 65px;
+}
+
+.form h1 {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #000000;
+}
+.form h5 {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid #000000;
+}
+
+.form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #000000;
+    color: #fff;
+} */
