@@ -562,3 +562,15 @@
         flex: 1 1 100%;
     }
 }
+
+@media (max-width: 480px) {
+    .products_grid {
+        grid-template-columns: 1fr;
+    }
+    .special_offer_card {
+        padding: 16px 12px;
+    }
+    .catalogues_main {
+        padding: 16px 12px;
+    }
+}

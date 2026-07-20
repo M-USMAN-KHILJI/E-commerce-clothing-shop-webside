@@ -238,4 +238,10 @@
         flex-direction: column;
         gap: 15px;
     }
+    .cart_container {
+        padding: 15px;
+    }
+    .cart_summary {
+        padding: 20px;
+    }
 }

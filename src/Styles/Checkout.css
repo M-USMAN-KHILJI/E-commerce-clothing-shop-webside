@@ -722,4 +722,7 @@
     .order_success_card {
         padding: 30px 20px;
     }
+    .checkout_container {
+        padding: 15px;
+    }
 }

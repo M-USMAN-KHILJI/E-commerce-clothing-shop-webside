@@ -367,3 +367,23 @@
         flex-wrap: wrap;
     }
 }
+
+@media (max-width: 576px) {
+    .prodect_container {
+        padding: 10px 10px 30px;
+    }
+    .prodect_main_image {
+        min-height: 220px;
+        padding: 15px;
+    }
+    .thumbnail {
+        width: 60px;
+        height: 60px;
+    }
+    .prodect_title {
+        font-size: 20px;
+    }
+    .prodect_price {
+        font-size: 22px;
+    }
+}
