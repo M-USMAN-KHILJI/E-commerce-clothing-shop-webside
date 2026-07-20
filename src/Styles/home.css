@@ -492,7 +492,11 @@
 }
 
 /* ===== RESPONSIVE ===== */
-@media (max-width: 1024px) {
+@media (max-width: 1439px) {
+    .home_container { max-width: 100%; }
+}
+
+@media (max-width: 1023px) {
     .home_top_row {
         flex-direction: column;
     }
@@ -534,7 +538,7 @@
     }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 767px) {
     .home_container {
         padding: 0 12px 24px;
     }
@@ -561,9 +565,6 @@
     .bottom_feature_item {
         flex: 1 1 100%;
     }
-}
-
-@media (max-width: 480px) {
     .products_grid {
         grid-template-columns: 1fr;
     }

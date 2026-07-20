@@ -703,7 +703,11 @@
 }
 
 /* ====== Responsive ====== */
-@media (max-width: 992px) {
+@media (max-width: 1439px) {
+    .checkout_container { max-width: 100%; }
+}
+
+@media (max-width: 1023px) {
     .checkout_content {
         flex-direction: column;
     }
@@ -714,7 +718,7 @@
     }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 767px) {
     .checkout_form_section {
         padding: 24px;
     }

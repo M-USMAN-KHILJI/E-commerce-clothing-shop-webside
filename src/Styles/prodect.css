@@ -332,7 +332,17 @@
 }
 
 /* ===== RESPONSIVE ===== */
-@media (max-width: 768px) {
+@media (max-width: 1439px) {
+    .prodect_container { max-width: 100%; }
+}
+
+@media (max-width: 1023px) {
+    .prodect_detail_row {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 767px) {
     .prodect_container {
         padding: 16px 16px 40px;
     }
@@ -368,7 +378,7 @@
     }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 575px) {
     .prodect_container {
         padding: 10px 10px 30px;
     }
