@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import axios from 'axios';
+import { useContext, ShopContext } from '../Api/Index';
 import Navber from './Navber';
 import '../Styles/prodect.css';
 
@@ -11,6 +12,7 @@ function Prodect() {
     const [loading, setLoading] = useState(true);
     const [selectedImage, setSelectedImage] = useState(0);
     const [quantity, setQuantity] = useState(1);
+    const { addToCart, isInCart } = useContext(ShopContext);
 
     useEffect(() => {
         const fetchProduct = async () => {
@@ -115,8 +117,15 @@ function Prodect() {
 
                         {/* Action Buttons */}
                         <div className='prodect_actions'>
-                            <button className='add_cart_btn'>🛒 Add to Cart</button>
-                            <button className='buy_now_btn'>Buy Now</button>
+                            <button
+                                className='add_cart_btn'
+                                onClick={() => addToCart(product, quantity)}
+                                disabled={isInCart(product.id)}
+                                style={isInCart(product.id) ? { backgroundColor: '#4CAF50', color: 'white', cursor: 'not-allowed', borderColor: '#4CAF50' } : {}}
+                            >
+                                {isInCart(product.id) ? '✓ Added to Cart' : '🛒 Add to Cart'}
+                            </button>
+                            <button className='buy_now_btn' onClick={() => navigate("/checkout")}>Buy Now</button>
                         </div>
 
                         {/* Features */}

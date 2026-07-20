@@ -1,10 +1,14 @@
-import React, { useState, useEffect } from 'react';
-import '../Styles/home.css';
-import Navber from './Navber';
-import { useNavigate } from 'react-router-dom';
-import clother from '../assets/colth.png';
-import axios from 'axios';
-import view from './View'
+import {
+    React,
+    useState,
+    useEffect,
+    useNavigate,
+    Navber,
+    useProducts,
+    clother,
+    useContext,
+    ShopContext
+} from "../Api/Index";
 
 
 
@@ -12,23 +16,9 @@ import view from './View'
 
 function Home() {
     const navigate = useNavigate();
-    const [products, setProducts] = useState([]);
-    const [loading, setLoading] = useState(true);
+    const { products, loading } = useProducts();
+    const { addToCart, toggleFavourite, isFavourite, isInCart } = useContext(ShopContext);
 
-    useEffect(() => {
-        const fetchProducts = async () => {
-            try {
-                const response = await axios.get('https://api.escuelajs.co/api/v1/products');
-                setProducts(response.data);
-                console.log(response.data);
-            } catch (error) {
-                console.error('Error fetching products:', error);
-            } finally {
-                setLoading(false);
-            }
-        };
-        fetchProducts();
-    }, []);
 
     return (
         <>
@@ -37,6 +27,7 @@ function Home() {
             <div className='home_container'>
                 {/* ===== TOP SECTION: Categories + Hero ===== */}
                 <div className='home_top_row'>
+
 
                     {/* LEFT SIDEBAR */}
                     <div className='left_sidebar'>
@@ -52,7 +43,7 @@ function Home() {
                                 <a onClick={() => navigate("/Kids")}>
                                     <div className='men_clo'><span className='icon'>🧒</span> Kids</div>
                                 </a>
-                                <a onClick={() => navigate("/Shoes")}>
+                                <a onClick={() => navigate("/Kids")}>
                                     <div className='men_clo'><span className='icon'>👟</span> Shoes</div>
                                 </a>
                                 <a onClick={() => navigate("/kids")}>
@@ -68,7 +59,7 @@ function Home() {
                             <div className='offer_icon'>🎁</div>
                             <h5>Special Offer!</h5>
                             <p>Get 20% off on your first order</p>
-                            <button className='shop_now_btn' onClick={() => navigate("/Men")}>Shop Now</button>
+                            <button className='shop_now_btn' onClick={() => navigate("/Special")}>Shop Now</button>
                         </div>
                     </div>
 
@@ -130,7 +121,13 @@ function Home() {
                                 <div className='product_card' key={item.id} onClick={() => navigate(`/prodect/${item.id}`)} style={{ cursor: 'pointer' }}>
                                     <div className='product_image_wrapper'>
                                         <img src={item.images?.[0]} alt={item.title} className='product_image' />
-                                        <button className='wishlist_btn'>♡</button>
+                                        <button
+                                            className='wishlist_btn'
+                                            onClick={(e) => { e.stopPropagation(); toggleFavourite(item); }}
+                                            style={{ color: isFavourite(item.id) ? '#e74c3c' : '#666' }}
+                                        >
+                                            {isFavourite(item.id) ? '❤️' : '♡'}
+                                        </button>
                                     </div>
                                     <div className='product_info'>
                                         <h4 className='product_name'>{item.title}</h4>
@@ -140,8 +137,13 @@ function Home() {
                                             <span className='rating_value'>{item.category?.name}</span>
                                         </div>
                                     </div>
-                                    <button className='add_to_cart_btn'>
-                                        🛒 Add to Cart
+                                    <button
+                                        className='add_to_cart_btn'
+                                        onClick={(e) => { e.stopPropagation(); addToCart(item); }}
+                                        disabled={isInCart(item.id)}
+                                        style={isInCart(item.id) ? { backgroundColor: '#4CAF50', color: 'white', cursor: 'not-allowed' } : {}}
+                                    >
+                                        {isInCart(item.id) ? '✓ Added to Cart' : '🛒 Add to Cart'}
                                     </button>
                                 </div>
                             ))

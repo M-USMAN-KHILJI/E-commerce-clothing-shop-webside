@@ -1,7 +1,4 @@
-import React, { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
-import ShopImage from '../assets/ShopImage.png'
-import '../Styles/Sigin.css'
+import { useState, useNavigate, ShopImage, React } from '../Api/Index'
 
 function Sigin() {
     const [fullName, setFullName] = useState('')

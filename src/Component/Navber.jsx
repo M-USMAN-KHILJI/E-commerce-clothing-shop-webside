@@ -1,8 +1,5 @@
-import React from 'react'
-import { useNavigate } from 'react-router-dom'
+import { React, useNavigate } from '../Api/Index'
 import '../Styles/Navber.css'
-import Home from './Home'
-
 
 function Navber() {
     const navigate = useNavigate()
@@ -24,23 +21,23 @@ function Navber() {
                                     <a class="nav-link active" aria-current="page" onClick={() => navigate('/home')}>Home</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link" onClick={() => navigate('/Man')}>Man</a>
+                                    <a class="nav-link active" onClick={() => navigate('/Man')}>Man</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link" onClick={() => navigate('/Women')} >
+                                    <a class="nav-link active" onClick={() => navigate('/Women')} >
                                         Woman
                                     </a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link" onClick={() => navigate('/Kids')} >kids</a>
+                                    <a class="nav-link active" onClick={() => navigate('/Kids')} >kids</a>
                                 </li>
 
                                 <li class="nav-item">
-                                    <a class="nav-link" onClick={() => navigate('/Shore')} >Shore</a>
+                                    <a class="nav-link active" onClick={() => navigate('/Shore')} >Shore</a>
                                 </li>
 
                                 <li class="nav-item">
-                                    <a class="nav-link" onClick={() => navigate('/Kids')} >Collection</a>
+                                    <a class="nav-link active" onClick={() => navigate('/Kids')} >Collection</a>
                                 </li>
 
                             </ul>
