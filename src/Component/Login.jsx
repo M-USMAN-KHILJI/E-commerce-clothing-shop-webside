@@ -26,7 +26,7 @@ function Login() {
 
     return (
         <>
-            <div className='main'>
+            <div className='man'>
                 <div className='inputMain'>
                     <div className='image'>
                         <img src={ShopImage} alt="ShopImage" className='img' />

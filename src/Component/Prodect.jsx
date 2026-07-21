@@ -125,7 +125,7 @@ function Prodect() {
                             >
                                 {isInCart(product.id) ? '✓ Added to Cart' : '🛒 Add to Cart'}
                             </button>
-                            <button className='buy_now_btn' onClick={() => navigate("/checkout")}>Buy Now</button>
+                            <button className='buy_now_btn' onClick={() => navigate("/Checkout")}>Buy Now</button>
                         </div>
 
                         {/* Features */}

@@ -157,18 +157,22 @@
         min-height: auto;
         padding: 24px;
     }
+
     .Separator_sigin {
         display: none;
     }
+
     .image_sigin {
         margin-bottom: 20px;
     }
+
     .img_sigin {
         max-width: 300px;
         max-height: 300px;
         border-radius: 30px;
         object-fit: cover;
     }
+
     .form_sigin {
         max-width: 400px;
     }
@@ -182,6 +186,7 @@
         padding: 0;
         overflow: hidden;
     }
+
     .inputMain_sigin {
         flex-direction: column;
         align-items: center;
@@ -192,9 +197,11 @@
         -webkit-overflow-scrolling: touch;
         box-shadow: none;
     }
+
     .Separator_sigin {
         display: none;
     }
+
     .image_sigin {
         width: 100%;
         display: flex;
@@ -202,45 +209,55 @@
         flex-shrink: 0;
         margin-bottom: 0;
     }
+
     .img_sigin {
-        width: 120px;
-        max-width: 120px;
-        height: 120px;
+        width: 220px;
+        max-width: 220px;
+        height: 320px;
         margin: 10px auto 5px;
         border-radius: 20px;
         object-fit: cover;
     }
+
     .form_sigin_container {
         padding: 0 10px;
         width: 100%;
         flex: 1;
     }
+
     .form_sigin {
         max-width: 100%;
     }
+
     .form_sigin h1 {
         font-size: 22px;
         margin-bottom: 4px;
     }
+
     .form_sigin h5 {
         font-size: 13px;
         margin-bottom: 12px;
     }
+
     .input_header {
         margin-bottom: 4px;
     }
+
     .input_container {
         margin-bottom: 12px;
     }
+
     .input_container input {
         padding: 10px;
         font-size: 14px;
     }
+
     .signupButton {
         padding: 10px;
         margin-top: 8px;
         font-size: 14px;
     }
+
     .login_link {
         margin-top: 12px;
     }

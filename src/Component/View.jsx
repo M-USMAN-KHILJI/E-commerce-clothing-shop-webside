@@ -18,14 +18,16 @@ function View() {
 
             <div className='products_grid' style={{ marginTop: '50px' }}>
                 {loading ? (
-                    <p style={{ gridColumn: '1 / -1', textAlign: 'center', color: '#888', padding: '40px 0' }}>Loading products...</p>
+                    <p style={{ gridColumn: '1 / -1', textAlign: 'center', color: '#888', padding: '40px 0' }}><div class="spinner-border" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div></p>
                 ) : (
                     products.map((item) => (
                         <div className='product_card' key={item.id} onClick={() => navigate(`/prodect/${item.id}`)} style={{ cursor: 'pointer' }}>
                             <div className='product_image_wrapper'>
                                 <img src={item.images?.[0]} alt={item.title} className='product_image' />
-                                <button 
-                                    className='wishlist_btn' 
+                                <button
+                                    className='wishlist_btn'
                                     onClick={(e) => { e.stopPropagation(); toggleFavourite(item); }}
                                     style={{ color: isFavourite(item.id) ? '#e74c3c' : '#666' }}
                                 >
@@ -40,7 +42,7 @@ function View() {
                                     <span className='rating_value'>{item.category?.name}</span>
                                 </div>
                             </div>
-                            <button 
+                            <button
                                 className='add_to_cart_btn'
                                 onClick={(e) => { e.stopPropagation(); addToCart(item); }}
                                 disabled={isInCart(item.id)}

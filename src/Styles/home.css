@@ -493,7 +493,9 @@
 
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1439px) {
-    .home_container { max-width: 100%; }
+    .home_container {
+        max-width: 100%;
+    }
 }
 
 @media (max-width: 1023px) {
@@ -541,6 +543,12 @@
 @media (max-width: 767px) {
     .home_container {
         padding: 0 12px 24px;
+
+    }
+
+    .home_top_row {
+        flex-direction: column-reverse;
+        margin-top: 20px;
     }
 
     .left_sidebar {
@@ -565,12 +573,15 @@
     .bottom_feature_item {
         flex: 1 1 100%;
     }
+
     .products_grid {
         grid-template-columns: 1fr;
     }
+
     .special_offer_card {
         padding: 16px 12px;
     }
+
     .catalogues_main {
         padding: 16px 12px;
     }

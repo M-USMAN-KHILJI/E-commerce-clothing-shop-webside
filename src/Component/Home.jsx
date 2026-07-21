@@ -115,7 +115,9 @@ function Home() {
 
                     <div className='products_grid'>
                         {loading ? (
-                            <p style={{ gridColumn: '1 / -1', textAlign: 'center', color: '#888', padding: '40px 0' }}>Loading products...</p>
+                            <p style={{ gridColumn: '1 / -1', textAlign: 'center', color: '#888', padding: '40px 0' }}><div class="spinner-border" role="status">
+                                <span class="visually-hidden">Loading...</span>
+                            </div></p>
                         ) : (
                             products.slice(0, 20).map((item) => (
                                 <div className='product_card' key={item.id} onClick={() => navigate(`/prodect/${item.id}`)} style={{ cursor: 'pointer' }}>
