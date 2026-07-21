@@ -250,7 +250,8 @@
         height: 50vh;
         padding: 0;
         overflow: hidden;
-        margin-top: 130px;
+        margin-top: 80px;
+
 
     }
 
@@ -276,11 +277,16 @@
     }
 
     .img {
-        width: 120px;
-        height: 120px;
+        width: 220px;
+        height: 260px;
         margin: 10px auto 5px;
         border-radius: 20px;
         object-fit: cover;
+        margin-bottom: 20px;
+        /* width: 220px;
+        max-width: 220px;
+        height: 320px; */
+
     }
 
     .form {
