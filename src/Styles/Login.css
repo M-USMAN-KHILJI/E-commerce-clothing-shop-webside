@@ -246,8 +246,8 @@
 /* ===== RESPONSIVE: Mobile (320px–767px) ===== */
 @media (max-width: 767px) {
     .man {
-        min-height: 80vh;
-        height: 50vh;
+        min-height: 120vh;
+        height: 80vh;
         padding: 0;
         overflow: hidden;
         margin-top: 80px;
